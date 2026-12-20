@@ -10,5 +10,13 @@
   "engines": { "node": ">=20" },
   "keywords": ["dials", "dial", "knob", "slider", "piano", "keyboard", "oscilloscope", "meter", "canvas", "synth", "games", "education", "creative-coding"],
   "author": "John Wylie",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnwylie70/dials.js.git"
+  },
+  "homepage": "https://www.circuitry.dev/dials",
+  "bugs": {
+    "url": "https://github.com/johnwylie70/dials.js/issues"
+  }
 }
